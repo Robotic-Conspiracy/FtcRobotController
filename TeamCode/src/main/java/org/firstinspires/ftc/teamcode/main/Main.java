@@ -5,6 +5,7 @@ import com.acmerobotics.dashboard.telemetry.MultipleTelemetry;
 import com.qualcomm.robotcore.eventloop.opmode.LinearOpMode;
 import com.qualcomm.robotcore.eventloop.opmode.TeleOp;
 import com.qualcomm.robotcore.hardware.DcMotor;
+import com.qualcomm.robotcore.hardware.DcMotorEx;
 import com.qualcomm.robotcore.hardware.Servo;
 
 @TeleOp(name = "main! (for real this time)")
@@ -25,7 +26,7 @@ public class Main extends LinearOpMode {
         );
         handler.initialize_arm(
                 //for slower speed but steady change arm_rotator_motor to be DcMotorEx.class
-                hardwareMap.get(DcMotor.class, "arm_control"),
+                hardwareMap.get(DcMotorEx.class, "arm_control"),
                 hardwareMap.get(DcMotor.class, "arm_extender" )
         );
 

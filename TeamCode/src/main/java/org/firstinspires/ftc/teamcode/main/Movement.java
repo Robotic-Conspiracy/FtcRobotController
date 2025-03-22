@@ -10,7 +10,7 @@ public class Movement extends RobotModule{
     private DcMotor front_right_wheel;
     private DcMotor back_left_wheel;
     private DcMotor back_right_wheel;
-    public static double speed = 0.5;
+    public static double speed = 0.6;
 
     public Movement(DcMotor front_left_wheel, DcMotor front_right_wheel, DcMotor back_left_wheel, DcMotor back_right_wheel){
         this.front_left_wheel = front_left_wheel;

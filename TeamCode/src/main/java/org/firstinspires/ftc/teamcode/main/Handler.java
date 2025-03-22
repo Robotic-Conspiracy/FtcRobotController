@@ -2,6 +2,7 @@ package org.firstinspires.ftc.teamcode.main;
 
 import com.acmerobotics.dashboard.config.Config;
 import com.qualcomm.robotcore.hardware.DcMotor;
+import com.qualcomm.robotcore.hardware.DcMotorEx;
 import com.qualcomm.robotcore.hardware.Gamepad;
 import com.qualcomm.robotcore.hardware.Servo;
 import org.firstinspires.ftc.robotcore.external.Telemetry;
@@ -37,7 +38,11 @@ public class Handler{
         this.movement = new Movement(front_left_wheel, front_right_wheel, back_left_wheel, back_right_wheel);
         Movement_active = true;
     }
-    public void initialize_arm(DcMotor arm_rotator_motor, DcMotor arm_extender_motor){
+    /*public void initialize_arm(DcMotor arm_rotator_motor, DcMotor arm_extender_motor){
+        this.arm = new Arm(arm_rotator_motor, arm_extender_motor);
+        Arm_active = true;
+    }*/
+    public void initialize_arm(DcMotorEx arm_rotator_motor, DcMotor arm_extender_motor){
         this.arm = new Arm(arm_rotator_motor, arm_extender_motor);
         Arm_active = true;
     }
