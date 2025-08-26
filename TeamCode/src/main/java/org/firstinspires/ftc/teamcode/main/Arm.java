@@ -4,6 +4,8 @@ import com.acmerobotics.dashboard.config.Config;
 import com.qualcomm.robotcore.hardware.DcMotor;
 import com.qualcomm.robotcore.hardware.DcMotorEx;
 
+import org.firstinspires.ftc.robotcore.external.Telemetry;
+
 @Config
 public class Arm extends RobotModule{
     private static double P = 10;
@@ -42,4 +44,10 @@ public class Arm extends RobotModule{
         arm_extender_motor.setPower(right_stick_y * -1);
     }
 
+    public Telemetry telemetry(Telemetry telemetry){
+        telemetry.addData("Arm TargetPosition", this.arm_rotator_motor.getTargetPosition());
+        telemetry.addData("Arm Position", this.arm_rotator_motor.getCurrentPosition());
+        telemetry.addData("Arm RunMode", this.arm_rotator_motor.getMode());
+        return telemetry;
+    }
 }
